@@ -84,3 +84,4 @@ async function getQuote() {
 }
 loadProducts().then(refresh);
 </script></body></html>"""
+# rev 1
