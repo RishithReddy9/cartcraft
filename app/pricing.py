@@ -34,4 +34,4 @@ def cart_totals(lines: list[dict], code: str | None = None) -> dict:
     tax = money(taxable * Decimal(TAX_RATE))
     total = taxable + tax
     return {"subtotal": str(subtotal), "discount": str(discount), "tax": str(tax), "total": str(total)}
-# rev 15
+# rev 21
