@@ -7,4 +7,4 @@ COUPONS = {
     "FLAT50": {"type": "flat", "value": "50"},       # Rs 50 off
     "FLAT300": {"type": "flat", "value": "300"},     # Rs 300 off (never more than the subtotal)
 }
-# rev 22
+# rev 25
