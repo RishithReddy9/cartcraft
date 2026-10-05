@@ -58,4 +58,4 @@ def test_shipping_quote_standard(page: Page, base_url: str):
     p = CartPage(page, base_url).open()
     p.get_quote("560001")
     expect(p.shipping_result).to_have_text(f"Delivery in 4 days, fee {RUPEE}59.00")
-# rev 26
+# rev 33
