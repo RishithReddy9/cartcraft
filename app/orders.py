@@ -18,4 +18,4 @@ def place_order() -> dict:
     order_id = f"ORD-{_COUNTER['n']:04d}"
     cart.reset()
     return {"order_id": order_id, "total": snap["total"]}
-# rev 31
+# rev 36
