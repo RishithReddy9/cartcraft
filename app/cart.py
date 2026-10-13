@@ -43,4 +43,4 @@ def view() -> dict:
         p = get_product(pid)
         lines.append({"id": pid, "name": p["name"], "price": p["price"], "qty": qty})
     return {"lines": lines, "coupon": _STATE["coupon"], **cart_totals(lines, _STATE["coupon"])}
-# rev 33
+# rev 37
