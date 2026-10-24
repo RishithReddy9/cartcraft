@@ -30,4 +30,4 @@ def quote(pin: str, subtotal: str) -> dict:
     zone = RATES["zones"].get(pin[0], RATES["default"])
     fee = "0.00" if float(subtotal) >= float(FREE_SHIPPING_FROM) else zone["fee"]
     return {"fee": fee, "days": zone["days"]}
-# rev 38
+# rev 42
