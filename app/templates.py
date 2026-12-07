@@ -1,7 +1,7 @@
 """The single page of CartCraft (plain HTML + a little JavaScript, no template engine)."""
 
 PAGE = """<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><title>CartCraft</title>
+<html lang="en"><head><meta charset="utf-8"><title>CartCraft Store</title>
 <style>
 body{font-family:system-ui;margin:32px;color:#1b2540;max-width:760px}
 .panel{border:1px solid #d9dce3;border-radius:8px;padding:16px;margin:16px 0}
@@ -10,7 +10,7 @@ table{width:100%;border-collapse:collapse} td,th{padding:4px 8px;text-align:left
 #message{min-height:1.4em;color:#8a2b0b}
 </style></head>
 <body>
-<h1 id="title" data-testid="page-title">CartCraft</h1>
+<h1 id="title" data-testid="page-title">CartCraft Store</h1>
 
 <div class="panel" id="products" data-testid="products"></div>
 
